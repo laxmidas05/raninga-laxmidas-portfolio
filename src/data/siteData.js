@@ -2,13 +2,13 @@ export const siteData = {
   profile: {
     name: "Laxmidas Raninga",
     role: "Business Development Executive",
-    location: "India, serving startups across the US, UAE, and Europe",
+    location: "Remote business development support for software and IT service companies",
     email: "raningalaxmidas@gmail.com",
     phone: "+91 74053 52700",
     whatsapp: "https://wa.me/917405352700",
     linkedin: "https://www.linkedin.com/in/laxmidas-raninga-business-develoment/",
     shortBio:
-      "Helping startups and growth-stage teams choose the right digital product path, align the right execution setup, and move faster with fewer mistakes."
+      "Business Development Executive helping software companies build qualified pipelines, stronger proposals, and better client conversations."
   },
   navigation: [
     { label: "Home", path: "/" },
@@ -18,87 +18,266 @@ export const siteData = {
     { label: "Contact", path: "/contact" }
   ],
   hero: {
-    eyebrow: "Business development for product-led startups",
-    heading: "I help startups turn ambitious product ideas into practical, scalable digital products.",
+    eyebrow: "Business Development Executive for IT Services",
+    heading: "IT business development, lead generation, and client acquisition for software companies.",
     summary:
-      "From SaaS and AI to blockchain and custom software, I work with founders and business teams to sharpen the product direction, structure delivery, and connect commercial goals with execution.",
+      "I help software and IT service teams create qualified opportunities, manage sales conversations, write clearer proposals, and connect client requirements with the right digital solution.",
     rotatingFocus: [
-      "SaaS product planning",
-      "AI solution strategy",
-      "Dedicated team matching",
-      "Custom software delivery"
+      "IT lead generation",
+      "Client acquisition",
+      "Proposal writing",
+      "B2B software sales"
     ]
   },
   metrics: [
     { value: "2+ Years", label: "business development experience" },
-    { value: "20+", label: "solution conversations across sectors" },
-    { value: "4 Core Tracks", label: "SaaS, AI, blockchain, custom software" },
-    { value: "Global Reach", label: "startup teams across multiple markets" }
+    { value: "Pipeline Focus", label: "lead generation, proposals, and follow-ups" },
+    { value: "20+", label: "qualified solution conversations" },
+    { value: "B2B Focus", label: "software services, SaaS, and digital solutions" }
+  ],
+  homeHighlights: [
+    {
+      title: "IT Lead Generation",
+      summary:
+        "Build a relevant prospect pipeline for web, mobile, SaaS, AI, blockchain, and custom software service opportunities."
+    },
+    {
+      title: "Client Acquisition",
+      summary:
+        "Move prospects from first response to qualified opportunity through discovery, positioning, and consistent sales follow-up."
+    },
+    {
+      title: "Proposal Writing",
+      summary:
+        "Create clearer, client-focused proposals that connect business problems with practical software delivery outcomes."
+    }
   ],
   aboutStory: [
-    "Most startups do not fail because the idea is weak. Momentum breaks when execution is fragmented, the technical route is unclear, or the delivery team is not matched to the product stage.",
-    "My role is to reduce that friction. I work with founders and business stakeholders to frame the right solution, define the practical build path, and connect delivery decisions to growth outcomes.",
-    "That usually means better scoping, stronger communication, fewer avoidable mistakes, and a faster move from discussion to launch."
+    "I work at the point where prospect research, outreach, proposal writing, and client requirements need to turn into real business opportunities.",
+    "My focus is IT business development: finding relevant projects, bidding on portals, starting conversations through LinkedIn, running campaign follow-ups, and positioning software services in a clear commercial way.",
+    "That means stronger lead quality, sharper proposals, consistent follow-ups, better client communication, and smoother handoff between sales conversations and technical delivery."
   ],
   expertise: [
-    "Product discovery",
-    "Go-to-market alignment",
-    "SaaS delivery planning",
-    "AI workflow opportunities",
-    "Blockchain positioning",
-    "CRM and ERP systems",
-    "Web and mobile solutions",
-    "Client communication",
-    "Delivery coordination"
+    "IT business development",
+    "Lead generation",
+    "Client acquisition",
+    "Upwork bidding",
+    "Fiverr",
+    "PeoplePerHour (PPH)",
+    "Guru",
+    "LinkedIn outreach",
+    "Campaign follow-ups",
+    "B2B sales",
+    "SaaS sales",
+    "Proposal writing",
+    "Negotiation",
+    "CRM follow-ups",
+    "Strategic partnerships",
+    "Client communication"
   ],
   services: [
     {
-      title: "Startup Product Consulting",
+      title: "IT Business Development",
       summary:
-        "Shape the solution before execution with stronger scope definition, feature logic, and commercial alignment."
+        "Create business opportunities by connecting software capabilities with the right client needs and market direction."
     },
     {
-      title: "Custom Software Solutions",
+      title: "Bidding Portal Management",
       summary:
-        "Plan and coordinate internal platforms, CRM systems, ERP tools, and workflow software built around business operations."
+        "Find relevant projects, prepare tailored bids, manage replies, and support follow-ups across Upwork, Fiverr, PPH, and Guru."
     },
     {
-      title: "SaaS and Web Platforms",
+      title: "LinkedIn Outreach",
       summary:
-        "Support web product delivery across front-end, back-end, cloud, dashboard, and role-based platform requirements."
+        "Build targeted prospect lists, start relevant conversations, maintain follow-up rhythm, and turn network activity into sales opportunities."
     },
     {
-      title: "AI and Automation",
+      title: "Campaign-Led Prospecting",
       summary:
-        "Map AI product opportunities including chatbots, automation flows, support systems, and smarter internal tools."
+        "Support outreach campaigns with audience research, messaging angles, response tracking, and qualified meeting generation."
     },
     {
-      title: "Mobile App Delivery",
+      title: "Lead Generation",
       summary:
-        "Coordinate Android, iOS, Flutter, and React Native product builds for customer-facing and operational apps."
+        "Build qualified prospect pipelines through targeted outreach, research, follow-ups, and opportunity tracking."
     },
     {
-      title: "Dedicated Team Support",
+      title: "Client Acquisition",
       summary:
-        "Help businesses identify, structure, and align the right developers or delivery setup for sustained execution."
+        "Move prospects from first conversation to active opportunity with clear positioning, discovery, and value alignment."
+    },
+    {
+      title: "B2B Sales",
+      summary:
+        "Support consultative selling for startups, agencies, and businesses that need web, software, SaaS, or technical teams."
+    },
+    {
+      title: "Web & Software Solution Sales",
+      summary:
+        "Present web apps, mobile apps, custom software, CRM, ERP, and platform solutions in a business-focused way."
+    },
+    {
+      title: "SaaS Sales",
+      summary:
+        "Support SaaS conversations around product fit, demos, subscription value, onboarding needs, and long-term growth."
+    },
+    {
+      title: "Client Relationship Management",
+      summary:
+        "Maintain strong client communication, requirement clarity, trust, and long-term account opportunities."
+    },
+    {
+      title: "Proposal & Negotiation",
+      summary:
+        "Help prepare business proposals, clarify scope, handle pricing conversations, and support deal closure."
+    },
+    {
+      title: "Strategic Partnerships",
+      summary:
+        "Build partner relationships that create mutual growth through referrals, delivery collaboration, and market access."
+    }
+  ],
+  acquisitionChannels: [
+    {
+      title: "Upwork",
+      summary: "Targeted project search, bid writing, profile positioning, reply handling, and follow-up tracking."
+    },
+    {
+      title: "Fiverr",
+      summary: "Lead response support, service positioning, buyer communication, and conversion-focused follow-ups."
+    },
+    {
+      title: "PPH",
+      summary: "PeoplePerHour opportunity research, proposal drafting, client messaging, and pipeline organization."
+    },
+    {
+      title: "Guru",
+      summary: "Relevant job discovery, tailored proposals, portfolio-fit messaging, and deal conversation support."
+    },
+    {
+      title: "LinkedIn",
+      summary: "Prospect research, connection outreach, relationship building, and consultative sales conversations."
+    },
+    {
+      title: "Campaigns",
+      summary: "Outbound campaign planning, message testing, response follow-ups, and qualified meeting support."
+    }
+  ],
+  engagementModels: ["Full-Time", "Part-Time", "Dedicated", "Contract"],
+  workWithServices: [
+    {
+      title: "Blockchain & Web3",
+      items: [
+        "Blockchain development",
+        "Smart contracts",
+        "DApps",
+        "Web3 integrations",
+        "Wallet integrations",
+        "NFT platforms",
+        "Token systems"
+      ]
+    },
+    {
+      title: "AI, ML & Automation",
+      items: [
+        "AI/ML solutions",
+        "Generative AI apps",
+        "Chatbots",
+        "NLP",
+        "Computer vision",
+        "Predictive analytics",
+        "Workflow automation"
+      ]
+    },
+    {
+      title: "Data Engineering",
+      items: [
+        "Data pipelines",
+        "ETL/ELT",
+        "Data warehousing",
+        "Business intelligence",
+        "Analytics dashboards",
+        "Data integration",
+        "Reporting systems"
+      ]
+    },
+    {
+      title: "Front-End Development",
+      items: [
+        "React.js",
+        "Next.js",
+        "JavaScript",
+        "TypeScript",
+        "HTML/CSS",
+        "Responsive UI",
+        "Design system implementation"
+      ]
+    },
+    {
+      title: "Back-End Development",
+      items: [
+        "Node.js",
+        "Python",
+        "API development",
+        "Microservices",
+        "Database architecture",
+        "Authentication",
+        "Cloud-ready systems"
+      ]
+    },
+    {
+      title: "PHP & CMS Development",
+      items: [
+        "PHP",
+        "Laravel",
+        "WordPress",
+        "Custom CMS",
+        "WooCommerce",
+        "E-commerce platforms",
+        "Payment integrations"
+      ]
+    },
+    {
+      title: "Mobile App Development",
+      items: [
+        "Android",
+        "iOS",
+        "Flutter",
+        "React Native",
+        "Cross-platform apps",
+        "App modernization",
+        "API-connected mobile products"
+      ]
+    },
+    {
+      title: "Cloud, DevOps & QA",
+      items: [
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "CI/CD",
+        "Testing",
+        "Performance optimization",
+        "Maintenance support"
+      ]
     }
   ],
   process: [
     {
-      title: "Discover",
-      summary: "Understand the business stage, blockers, goals, audience, and delivery urgency."
+      title: "Research",
+      summary: "Identify target industries, buyer profiles, active project needs, and strongest service positioning."
     },
     {
-      title: "Shape",
-      summary: "Define the strongest solution route, stack direction, and scope boundaries."
+      title: "Reach",
+      summary: "Use bidding portals, LinkedIn outreach, and campaigns to start relevant business conversations."
     },
     {
-      title: "Align",
-      summary: "Connect the requirement to the right team, workflow, milestones, and communication model."
+      title: "Qualify",
+      summary: "Understand requirements, budget fit, decision timeline, scope clarity, and the right next step."
     },
     {
-      title: "Launch",
-      summary: "Move into execution with better priorities, clearer ownership, and measurable progress."
+      title: "Convert",
+      summary: "Support proposals, negotiation, client communication, and handoff into the delivery workflow."
     }
   ],
   caseStudies: [
@@ -108,11 +287,11 @@ export const siteData = {
       title: "B2B SaaS operations platform for multi-team workflow visibility",
       image: "/images/case-saas.svg",
       overview:
-        "A startup needed a clearer path for turning operational complexity into a structured SaaS product with role-based dashboards and process automation.",
+        "A startup needed clearer positioning and a practical proposal path for turning operational complexity into a structured SaaS product.",
       challenge:
         "The idea was commercially strong, but the team needed help translating scattered business requirements into a product structure that could scale cleanly.",
       approach:
-        "I helped organize the requirement into workflow blocks, user roles, product priorities, and an execution route that reduced ambiguity before build discussions.",
+        "I helped organize the client conversation into workflow blocks, user roles, product priorities, and an execution route that reduced ambiguity before build discussions.",
       outcome:
         "The concept became easier to scope, easier to communicate to a build team, and more credible for phased execution.",
       tags: ["Dashboard planning", "Workflow mapping", "SaaS discovery"]
@@ -123,11 +302,11 @@ export const siteData = {
       title: "AI support assistant to reduce repetitive customer queries",
       image: "/images/case-ai.svg",
       overview:
-        "A service-focused business wanted an AI-first support flow that could improve speed without losing consistency across customer conversations.",
+        "A service-focused business wanted to understand whether an AI support assistant could become a realistic development opportunity.",
       challenge:
         "The team needed clarity on what the assistant should automate, what needed escalation, and how the product should fit into existing support operations.",
       approach:
-        "I helped frame the assistant around user intent, escalation paths, workflow integration, and a practical rollout scope rather than vague AI positioning.",
+        "I helped frame discovery around user intent, escalation paths, workflow integration, and a practical rollout scope rather than vague AI positioning.",
       outcome:
         "The business gained a more practical automation direction with clearer expectations around impact, implementation effort, and user experience.",
       tags: ["AI chatbot", "Automation strategy", "Support flow"]
@@ -146,24 +325,84 @@ export const siteData = {
       outcome:
         "The concept was positioned more responsibly, with sharper product logic and reduced risk of overbuilding the solution.",
       tags: ["Web3 evaluation", "Product scoping", "Trust systems"]
+    },
+    {
+      slug: "devops-release-pipeline",
+      category: "DevOps / Cloud",
+      title: "Cloud deployment and CI/CD pipeline for a growing product team",
+      image: "/images/case-devops.svg",
+      overview:
+        "A software team needed a more reliable deployment process after manual releases started slowing down delivery and increasing production risk.",
+      challenge:
+        "The business had active customer demand, but releases depended on manual steps, unclear ownership, and limited visibility into build failures.",
+      approach:
+        "I helped frame the requirement around automated builds, environment planning, deployment checkpoints, monitoring needs, and the right DevOps support model.",
+      outcome:
+        "The team had a clearer DevOps roadmap that supported faster releases, stronger accountability, and fewer avoidable deployment issues.",
+      tags: ["CI/CD", "Cloud deployment", "Release planning"]
+    },
+    {
+      slug: "mern-marketplace-platform",
+      category: "MERN / Marketplace",
+      title: "MERN marketplace platform for vendor onboarding and order visibility",
+      image: "/images/case-mern.svg",
+      overview:
+        "A marketplace lead needed a structured web platform conversation around vendor onboarding, customer flows, admin controls, and order tracking.",
+      challenge:
+        "The founders had a broad idea but needed help separating MVP requirements from later-stage marketplace features.",
+      approach:
+        "I supported the planning around user roles, dashboard needs, API scope, database structure, and phased delivery using a MERN stack.",
+      outcome:
+        "The build direction became easier to estimate, communicate, and execute with a focused MVP path before expanding the platform.",
+      tags: ["MongoDB", "Express", "React", "Node.js"]
+    },
+    {
+      slug: "python-analytics-automation",
+      category: "Python / Analytics",
+      title: "Python automation system for reporting and operational analytics",
+      image: "/images/case-python.svg",
+      overview:
+        "An operations team wanted to reduce manual reporting work and turn scattered business data into repeatable insights.",
+      challenge:
+        "Reports were handled across spreadsheets and disconnected tools, creating delays, duplicated work, and inconsistent decision data.",
+      approach:
+        "I helped shape the solution around Python-based data processing, scheduled workflows, dashboards, and clean reporting outputs for business users.",
+      outcome:
+        "The client gained a practical automation plan that reduced manual effort and created a clearer path toward data-driven operations.",
+      tags: ["Python", "Automation", "Dashboards", "Reporting"]
+    },
+    {
+      slug: "php-business-portal",
+      category: "PHP / Web Portal",
+      title: "PHP business portal for service requests and customer management",
+      image: "/images/case-php.svg",
+      overview:
+        "A service business needed a custom portal to manage customer requests, internal status updates, documents, and admin workflows.",
+      challenge:
+        "The existing process relied on calls, messages, and manual tracking, making it difficult to maintain visibility as request volume increased.",
+      approach:
+        "I helped define the portal modules, customer and admin flows, Laravel-ready architecture, notification needs, and priority release scope.",
+      outcome:
+        "The portal concept moved from informal requirements into a structured PHP development plan with clear modules and delivery priorities.",
+      tags: ["PHP", "Laravel", "Customer portal", "Admin workflow"]
     }
   ],
   testimonials: [
     {
       quote:
-        "The conversation quickly moved from generic tech talk to a practical launch plan. That made decision-making much easier.",
+        "The conversation quickly moved from generic sales talk to a practical project direction. That made decision-making much easier.",
       author: "Startup Founder",
       role: "B2B product team"
     },
     {
       quote:
-        "Strong communication, fast understanding of the requirement, and clear suggestions on the right development approach.",
+        "Strong communication, fast understanding of the requirement, and clear suggestions on the right business approach.",
       author: "Operations Lead",
       role: "Service business"
     },
     {
       quote:
-        "Helpful in bridging the business requirement with what the product team actually needed to build first.",
+        "Helpful in bridging the business requirement with what the sales and delivery teams needed to clarify first.",
       author: "Growth Partner",
       role: "Digital venture"
     }
@@ -173,36 +412,36 @@ export const siteData = {
       year: "Now",
       title: "Business Development Executive",
       summary:
-        "Working with startups and growth businesses on solution planning, commercial alignment, and product delivery conversations."
+        "Working on IT business development, bidding portal outreach, LinkedIn prospecting, lead conversations, proposals, and solution positioning."
     },
     {
       year: "Recent Focus",
-      title: "Digital product and team coordination",
+      title: "Bidding portals, outreach, and sales pipeline",
       summary:
-        "Supporting SaaS, AI, mobile, blockchain, and custom software requirements across multiple industries."
+        "Supporting opportunities across Upwork, Fiverr, PPH, Guru, LinkedIn, campaigns, and software service requirements across multiple industries."
     },
     {
       year: "Ongoing",
-      title: "Startup advisory perspective",
+      title: "Client relationship growth",
       summary:
-        "Helping founders reduce execution risk by improving requirement clarity and delivery setup."
+        "Helping maintain stronger client communication, practical scope conversations, and long-term account opportunities."
     }
   ],
   insights: [
     {
-      title: "Clear scope protects budget and momentum",
+      title: "Good bids need specific client context",
       summary:
-        "Strong delivery usually starts with fewer assumptions and better prioritization before engineering work begins."
+        "A stronger proposal connects the client's pain, desired outcome, budget signal, and a believable delivery path."
     },
     {
-      title: "The right team matters as much as the stack",
+      title: "Follow-up discipline creates pipeline value",
       summary:
-        "Execution quality depends on communication rhythm, accountability, and fit, not just technology choices."
+        "Most opportunities need structured follow-ups, clear notes, and timely next steps before they become serious conversations."
     },
     {
-      title: "Every feature should tie back to business value",
+      title: "Sales and delivery must stay connected",
       summary:
-        "Roadmaps become much stronger when each release decision supports growth, retention, or operational efficiency."
+        "Client expectations are easier to manage when business conversations are aligned with real technical scope and execution capacity."
     }
   ],
   faq: [
@@ -212,11 +451,11 @@ export const siteData = {
     },
     {
       question: "Can you help before development starts?",
-      answer: "Yes. Early discovery, scoping, and team-fit conversations are a core part of the work."
+      answer: "Yes. I can support lead qualification, discovery, proposal preparation, scoping, and handoff before development begins."
     },
     {
       question: "Do you support global clients?",
-      answer: "Yes. I regularly work with businesses targeting or operating in the US, UAE, and Europe."
+      answer: "Yes. I support remote business development conversations for software and IT service companies."
     }
   ]
 };

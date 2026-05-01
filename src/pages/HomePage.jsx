@@ -6,7 +6,7 @@ import { primaryActions, siteData } from "../data/siteData";
 
 function HomePage() {
   const featuredCases = siteData.caseStudies.slice(0, 2);
-  const serviceHighlights = siteData.services.slice(0, 3);
+  const serviceHighlights = siteData.homeHighlights;
 
   return (
     <>
@@ -24,8 +24,13 @@ function HomePage() {
           </div>
 
           <aside className="hero-panel">
-            <p className="panel-kicker">Positioning</p>
-            <h2>Helping founders close the gap between idea, execution, and market traction.</h2>
+            <p className="panel-kicker">Business development executive</p>
+            <h2>Turning qualified conversations into software service opportunities.</h2>
+            <img
+              src="/images/business-development-graphic.svg"
+              alt="Modern business development dashboard showing pipeline, proposals, and client acquisition"
+              className="hero-graphic"
+            />
             <div className="metric-grid">
               {siteData.metrics.map((metric) => (
                 <div className="metric-card" key={metric.label}>
@@ -40,9 +45,9 @@ function HomePage() {
 
       <section className="section-block">
         <SectionHeading
-          eyebrow="Why clients reach out"
-          title="A clear growth and delivery partner, not just another vendor contact."
-          intro="I work across early-stage and scaling teams that need product clarity, the right technical direction, and reliable delivery support across web, mobile, SaaS, AI, and custom business platforms."
+          eyebrow="IT lead generation and client acquisition"
+          title="Business development support for software companies that need better qualified opportunities."
+          intro="I support software and IT service teams with prospect qualification, business communication, proposal clarity, and the follow-up discipline needed to move serious clients toward the next step."
         />
         <div className="container feature-grid">
           {serviceHighlights.map((service, index) => (
@@ -58,8 +63,8 @@ function HomePage() {
       <section className="section-block accent-band">
         <div className="container split-heading">
           <div>
-            <p className="eyebrow">Featured case studies</p>
-            <h2>Recent product directions and business problems I help shape.</h2>
+            <p className="eyebrow">Software sales case studies</p>
+            <h2>Project conversations shaped through discovery, qualification, and proposal clarity.</h2>
           </div>
           <Link className="text-link" to="/projects">
             See all case studies
@@ -89,9 +94,9 @@ function HomePage() {
 
       <section className="section-block">
         <SectionHeading
-          eyebrow="Client perspective"
-          title="Startup teams usually need speed, direction, and fewer expensive mistakes."
-          intro="The work is usually a mix of business alignment, technical scoping, team coordination, and execution planning."
+          eyebrow="Business development results"
+          title="Strong client conversations need clear requirements, value alignment, and timely follow-ups."
+          intro="The work is usually a mix of prospect understanding, solution positioning, proposal support, relationship building, and clean communication between sales and delivery teams."
         />
         <div className="container testimonial-grid">
           {siteData.testimonials.map((item) => (
@@ -109,9 +114,9 @@ function HomePage() {
         <div className="container cta-card">
           <div>
             <p className="eyebrow">Start a conversation</p>
-            <h2>Need a stronger delivery engine for your next product move?</h2>
+            <h2>Need business development support for your software services?</h2>
             <p>
-              I can help shape the roadmap, organize the right build team, and move the project from discussion to execution.
+              I can help qualify opportunities, support proposals, improve client communication, and move serious conversations toward delivery.
             </p>
           </div>
           <ActionButtons actions={primaryActions} />

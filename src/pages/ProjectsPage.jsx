@@ -8,16 +8,16 @@ function ProjectsPage() {
         <div className="container page-hero-grid">
           <div>
             <p className="eyebrow">Projects</p>
-            <h1>Case studies that show how I help shape product direction and delivery confidence.</h1>
+            <h1>Software sales case studies for IT business development and client acquisition.</h1>
             <p className="page-intro">
-              These examples show the type of startup and business engagements I typically support across product planning, technical matching, and commercial alignment.
+              These examples show the type of opportunities I help qualify, shape, and move from early client interest into clearer project discussions.
             </p>
           </div>
           <div className="profile-card">
-            <p className="profile-label">Project lens</p>
-            <h2>Outcome-first thinking across launch, scale, and optimization.</h2>
+            <p className="profile-label">Sales lens</p>
+            <h2>Outcome-first thinking across lead qualification, proposal writing, and conversion.</h2>
             <p>
-              Every engagement is framed around business value, delivery feasibility, and the fastest path to a practical release.
+              Every opportunity is framed around client need, business value, delivery feasibility, and the next practical sales step.
             </p>
           </div>
         </div>
@@ -61,9 +61,9 @@ function ProjectsPage() {
 
       <section className="section-block accent-band">
         <SectionHeading
-          eyebrow="Delivery themes"
-          title="The recurring patterns across strong product engagements."
-          intro="Good outcomes usually come from strong scoping, realistic stack choices, and disciplined coordination between business and build teams."
+          eyebrow="Business development themes"
+          title="What improves lead quality, client communication, proposal clarity, and sales conversion."
+          intro="Good opportunities usually come from relevant targeting, specific proposals, disciplined follow-ups, and close coordination between sales and delivery teams."
         />
         <div className="container insight-grid">
           {siteData.insights.map((item) => (

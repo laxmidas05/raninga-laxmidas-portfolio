@@ -8,16 +8,16 @@ function ContactPage() {
         <div className="container page-hero-grid">
           <div>
             <p className="eyebrow">Contact</p>
-            <h1>Let&apos;s discuss your product idea, team requirement, or growth challenge.</h1>
+            <h1>Hire a Business Development Executive for IT services and software sales.</h1>
             <p className="page-intro">
-              Reach out if you need help evaluating a new build, assembling the right technical capability, or pushing an existing product forward.
+              Reach out if you need support with qualified lead handling, client communication, proposal writing, sales follow-ups, or business development coordination for digital solutions.
             </p>
           </div>
           <div className="profile-card">
-            <p className="profile-label">Preferred conversations</p>
-            <h2>Startup product strategy, execution planning, and delivery support.</h2>
+            <p className="profile-label">Best fit</p>
+            <h2>Software companies, agencies, and digital service teams that need stronger client acquisition support.</h2>
             <p>
-              Initial conversations work best when you can share your business stage, current blockers, and timeline.
+              Initial conversations work best when you can share your service focus, current sales challenge, expected support model, and growth goals.
             </p>
           </div>
         </div>
@@ -28,47 +28,61 @@ function ContactPage() {
           <div className="contact-panel">
             <article className="contact-method">
               <p className="eyebrow">Email</p>
-              <h3>Send project details</h3>
-              <p>Best for detailed conversations, business requirements, and initial context.</p>
+              <h3>Email for IT business development support</h3>
+              <p>Best for service details, proposal needs, sales process challenges, and engagement requirements.</p>
               <a href={`mailto:${siteData.profile.email}`}>{siteData.profile.email}</a>
             </article>
             <article className="contact-method">
               <p className="eyebrow">WhatsApp</p>
-              <h3>Fast initial discussion</h3>
-              <p>Useful if you want to start quickly and move into a call after the first exchange.</p>
+              <h3>WhatsApp for quick sales support discussions</h3>
+              <p>Useful if you want to quickly discuss lead handling, client replies, proposals, or follow-up support.</p>
               <a href={siteData.profile.whatsapp} target="_blank" rel="noreferrer">
                 {siteData.profile.phone}
               </a>
             </article>
             <article className="contact-method">
               <p className="eyebrow">LinkedIn</p>
-              <h3>Professional connect</h3>
-              <p>Good for ongoing relationship building, updates, and network-based introductions.</p>
+              <h3>LinkedIn for professional business development networking</h3>
+              <p>Good for professional networking, relationship building, updates, and business introductions.</p>
               <a href={siteData.profile.linkedin} target="_blank" rel="noreferrer">
                 View profile
               </a>
             </article>
           </div>
 
-          <div className="content-card">
-            <p className="eyebrow">What to include</p>
-            <h2>Useful context for a first conversation.</h2>
-            <ul className="clean-list">
-              <li>Your product or business type</li>
-              <li>What stage you are in right now</li>
-              <li>The core challenge or opportunity</li>
-              <li>Expected timeline and budget range</li>
-              <li>Whether you need strategy, execution, or both</li>
-            </ul>
+          <div className="contact-panel">
+            <article className="content-card">
+              <p className="eyebrow">Engagement model</p>
+              <h2>Hire me as a Business Development Executive based on your support model.</h2>
+              <div className="chip-row service-chip-row">
+                {siteData.engagementModels.map((model) => (
+                  <span className="chip" key={model}>
+                    {model}
+                  </span>
+                ))}
+              </div>
+            </article>
+
+            <article className="content-card">
+              <p className="eyebrow">What to include</p>
+              <h2>Useful business development context for a first conversation.</h2>
+              <ul className="clean-list">
+                <li>Your company type and services you sell</li>
+                <li>Target industries or ideal client profiles</li>
+                <li>Current lead generation or sales process challenge</li>
+                <li>Proposal, client reply, or follow-up support needed</li>
+                <li>Expected support model and timeline</li>
+              </ul>
+            </article>
           </div>
         </div>
       </section>
 
       <section className="section-block accent-band">
         <SectionHeading
-          eyebrow="FAQ"
-          title="Common questions before an engagement starts."
-          intro="Most first discussions focus on fit, delivery model, timeline, and whether the product direction is already clear enough to begin."
+          eyebrow="Business development FAQ"
+          title="Questions before hiring IT business development support."
+          intro="Most first discussions focus on service fit, sales process, proposal needs, follow-up workflow, support model, and growth goals."
         />
         <div className="container faq-list">
           {siteData.faq.map((item) => (
