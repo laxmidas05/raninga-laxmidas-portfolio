@@ -23,8 +23,8 @@ function Layout() {
                 </NavLink>
               ))}
             </nav>
-            <NavLink className="nav-cta button" to="/contact">
-              Hire Me
+            <NavLink className="button nav-cta" to="/contact">
+              Hire me
             </NavLink>
           </div>
         </div>

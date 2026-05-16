@@ -407,6 +407,32 @@ export const siteData = {
       role: "Digital venture"
     }
   ],
+  beliefs: [
+    {
+      title: "Sales",
+      items: [
+        "A good lead is context, timing, need, and a believable next step.",
+        "Follow-ups should make decisions easier, not louder.",
+        "A proposal works best when it explains business value before effort."
+      ]
+    },
+    {
+      title: "Software",
+      items: [
+        "The strongest software conversations connect scope, budget, users, and delivery risk early.",
+        "Not every idea needs every feature. A focused first version creates better momentum.",
+        "Sales and delivery should stay close enough that expectations never drift."
+      ]
+    },
+    {
+      title: "Work",
+      items: [
+        "Speed matters, but clear notes and clean handoffs save the deal later.",
+        "Client trust grows when communication is specific, calm, and consistent.",
+        "The best opportunities are usually built through patient relationship work."
+      ]
+    }
+  ],
   timeline: [
     {
       year: "Now",
