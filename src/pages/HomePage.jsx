@@ -3,138 +3,158 @@ import ActionButtons from "../components/ActionButtons";
 import { primaryActions, siteData } from "../data/siteData";
 
 function HomePage() {
-  const featuredCases = siteData.caseStudies.slice(0, 4);
-  const galleryItems = siteData.caseStudies.slice(0, 6);
-  const primaryServices = siteData.services.slice(0, 6);
+  const featuredCases = siteData.caseStudies.slice(0, 3);
+  const coreServices = siteData.services.slice(0, 6);
+  const skillItems = siteData.resumeSkillGroups.flatMap((group) => group.items).slice(0, 18);
+  const channelItems = siteData.acquisitionChannels.slice(0, 6);
 
   return (
     <>
-      <section className="hero-section">
-        <div className="container hero-grid">
-          <div className="hero-copy">
-            <p className="eyebrow">{siteData.hero.eyebrow}</p>
-            <h1>{siteData.hero.heading}</h1>
-            <p className="hero-lead">{siteData.hero.summary}</p>
-            <div className="hero-rotator" aria-label="Business development focus areas">
-              {siteData.hero.rotatingFocus.map((item) => (
-                <span className="rotating-text" key={item}>
-                  {item}
-                </span>
-              ))}
-            </div>
+      <section className="hero-section executive-hero">
+        <div className="container executive-grid">
+          <div className="executive-copy">
+            <p className="eyebrow">Business Development Executive</p>
+            <h1>{siteData.profile.name}</h1>
+            <p className="role-line">{siteData.profile.role}</p>
+            <p className="hero-lead">{siteData.professionalSummary}</p>
             <ActionButtons actions={primaryActions} />
           </div>
 
-          <div className="hero-panel">
-            <div className="hero-panel-top">
-              <div>
-                <span className="panel-kicker">Available for</span>
-                <h2>Software sales pipeline support</h2>
+          <aside className="executive-card" aria-label="Professional profile overview">
+            <div className="profile-identity">
+              <div className="profile-photo-frame">
+                <span>LR</span>
               </div>
-              <span className="status-pill">Remote</span>
+              <div>
+                <p>Available for</p>
+                <h2>IT sales pipeline support</h2>
+              </div>
             </div>
-            <img
-              className="hero-graphic"
-              src="/images/business-development-graphic.svg"
-              alt="Business development workflow illustration"
-            />
-            <div className="mini-metrics">
-              {siteData.metrics.map((metric) => (
-                <div className="metric-card" key={metric.label}>
-                  <strong>{metric.value}</strong>
-                  <span>{metric.label}</span>
+
+            <div className="pipeline-summary">
+              {siteData.process.map((step) => (
+                <div className="pipeline-step" key={step.title}>
+                  <span>{step.title}</span>
+                  <strong>{step.summary}</strong>
                 </div>
               ))}
             </div>
-          </div>
+
+            <div className="executive-metrics">
+              {siteData.metrics.map((metric) => (
+                <article key={metric.label}>
+                  <strong>{metric.value}</strong>
+                  <span>{metric.label}</span>
+                </article>
+              ))}
+            </div>
+          </aside>
         </div>
       </section>
 
-      <section className="section-block">
-        <div className="container split-heading">
+      <section className="section-block about-strip">
+        <div className="container section-title-row">
           <div>
-            <p className="eyebrow">Business development support</p>
-            <h2>Focused help for prospecting, proposals, follow-ups, and software service sales.</h2>
+            <p className="eyebrow">About Me</p>
+            <h2>Business development support for software companies that need qualified pipeline, clear proposals, and consistent follow-up.</h2>
           </div>
-          <p className="section-intro">
-            I support the commercial work that happens before a project becomes ready for delivery: identifying prospects, opening conversations, qualifying requirements, and keeping the pipeline organized.
-          </p>
-        </div>
-        <div className="container feature-grid">
-          {siteData.homeHighlights.map((item) => (
-            <article className="service-card highlight-card" key={item.title}>
-              <h3>{item.title}</h3>
-              <p>{item.summary}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="section-block accent-band">
-        <div className="container split-heading">
-          <div>
-            <p className="eyebrow">Sales channels</p>
-            <h2>Lead generation coverage across bidding portals, LinkedIn, and outbound campaigns.</h2>
-          </div>
-          <Link className="text-link" to="/services">
-            View services
+          <Link className="text-link" to="/about">
+            More about me
           </Link>
         </div>
-        <div className="container acquisition-grid">
-          {siteData.acquisitionChannels.map((channel) => (
-            <article className="channel-card" key={channel.title}>
-              <span>{channel.title}</span>
-              <p>{channel.summary}</p>
+        <div className="container about-layout">
+          <div className="about-card-large">
+            {siteData.aboutStory.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+          <div className="stat-wall">
+            {siteData.metrics.map((metric) => (
+              <article className="stat-tile" key={metric.label}>
+                <strong>{metric.value}</strong>
+                <span>{metric.label}</span>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section-block">
+        <div className="container section-title-row">
+          <div>
+            <p className="eyebrow">Work History</p>
+            <h2>Sales work organized around research, outreach, qualification, proposals, and client communication.</h2>
+          </div>
+        </div>
+        <div className="container work-ladder">
+          {siteData.workHistory.map((item, index) => (
+            <article className="ladder-item" key={item.role + item.period}>
+              <div className="ladder-number">{String(index + 1).padStart(2, "0")}</div>
+              <div className="ladder-copy">
+                <span>{item.period}</span>
+                <h3>{item.role}</h3>
+                <strong>{item.company}</strong>
+                <ul className="clean-list">
+                  {item.points.map((point) => (
+                    <li key={point}>{point}</li>
+                  ))}
+                </ul>
+              </div>
             </article>
           ))}
         </div>
       </section>
 
-      <section className="section-block">
-        <div className="container split-heading">
+      <section className="section-block solid-band">
+        <div className="container section-title-row">
           <div>
-            <p className="eyebrow">Featured work</p>
+            <p className="eyebrow">Featured Work</p>
             <h2>Software opportunities shaped from early interest into clearer project conversations.</h2>
           </div>
           <Link className="text-link" to="/projects">
-            All projects
+            View all work
           </Link>
         </div>
-        <div className="container case-study-grid">
+        <div className="container feature-showcase">
           {featuredCases.map((study) => (
-            <Link className="case-study-card" to="/projects" key={study.slug}>
-              <img src={study.image} alt={study.title} className="case-study-image" />
-              <div>
-                <span className="meta">{study.category}</span>
-                <h3>{study.title}</h3>
-                <p>{study.overview}</p>
-                <div className="chip-row">
-                  {study.tags.slice(0, 3).map((tag) => (
-                    <span className="chip" key={tag}>
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
+            <Link className="showcase-card" to="/projects" key={study.slug}>
+              <img src={study.image} alt={study.title} />
+              <span>{study.category}</span>
+              <h3>{study.title}</h3>
+              <p>{study.overview}</p>
             </Link>
           ))}
         </div>
       </section>
 
-      <section className="section-block accent-band">
-        <div className="container split-heading">
+      <section className="section-block">
+        <div className="container section-title-row">
           <div>
-            <p className="eyebrow">Core services</p>
-            <h2>Practical business development work for IT service growth.</h2>
+            <p className="eyebrow">Skills</p>
+            <h2>Business development strengths across lead generation, outreach, proposal writing, and software sales.</h2>
           </div>
-          <p className="section-intro">
-            Services can be combined for full-time, part-time, dedicated, or contract support depending on your current sales process.
-          </p>
         </div>
-        <div className="container service-grid">
-          {primaryServices.map((service, index) => (
-            <article className="service-card" key={service.title}>
-              <div className="card-index">{String(index + 1).padStart(2, "0")}</div>
+        <div className="container skill-cloud">
+          {skillItems.map((skill) => (
+            <span key={skill}>{skill}</span>
+          ))}
+        </div>
+      </section>
+
+      <section className="section-block service-wall-section">
+        <div className="container section-title-row">
+          <div>
+            <p className="eyebrow">What I Can Do</p>
+            <h2>Commercial support for the work that happens before a project is ready for delivery.</h2>
+          </div>
+          <Link className="text-link" to="/services">
+            Services
+          </Link>
+        </div>
+        <div className="container service-wall">
+          {coreServices.map((service, index) => (
+            <article className="service-slab" key={service.title}>
+              <span>{String(index + 1).padStart(2, "0")}</span>
               <h3>{service.title}</h3>
               <p>{service.summary}</p>
             </article>
@@ -143,17 +163,26 @@ function HomePage() {
       </section>
 
       <section className="section-block">
-        <div className="container split-heading">
-          <div>
-            <p className="eyebrow">Delivery areas</p>
-            <h2>Technology opportunities I help position, qualify, and hand off.</h2>
-          </div>
-          <span className="section-note">Software, SaaS, AI, blockchain, data, cloud, and mobile opportunities.</span>
-        </div>
-        <div className="container gallery-grid">
-          {galleryItems.map((item) => (
-            <img src={item.image} alt={item.title} key={item.slug} />
+        <div className="container channel-marquee">
+          {channelItems.map((channel) => (
+            <article key={channel.title}>
+              <strong>{channel.title}</strong>
+              <span>{channel.summary}</span>
+            </article>
           ))}
+        </div>
+      </section>
+
+      <section className="section-block contact-panel-section">
+        <div className="container contact-cta-panel">
+          <div>
+            <p className="eyebrow">Hire Me</p>
+            <h2>Need stronger lead generation, proposal writing, or client follow-up support?</h2>
+            <p>
+              I can support full-time, part-time, dedicated, or contract business development work for IT services and software sales.
+            </p>
+          </div>
+          <ActionButtons actions={primaryActions} />
         </div>
       </section>
     </>

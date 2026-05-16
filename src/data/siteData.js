@@ -35,6 +35,69 @@ export const siteData = {
     { value: "67K+ USD", label: "revenue generated through BD support" },
     { value: "B2B Focus", label: "software services, SaaS, and digital solutions" }
   ],
+  professionalSummary:
+    "Business Development Executive focused on IT services, lead generation, bidding portals, LinkedIn outreach, campaign follow-ups, proposal writing, and client acquisition. I help software companies turn scattered prospecting activity into qualified conversations, practical proposals, and clearer handoffs for delivery teams.",
+  profileSnapshot: [
+    { label: "Current focus", value: "IT business development and software sales" },
+    { label: "Primary channels", value: "Upwork, Fiverr, PPH, Guru, LinkedIn, campaigns" },
+    { label: "Support model", value: "Full-time, part-time, dedicated, or contract" },
+    { label: "Location", value: "Remote support for Indian and global software teams" }
+  ],
+  workHistory: [
+    {
+      role: "Business Development Executive",
+      company: "Software and IT service growth support",
+      period: "Current",
+      points: [
+        "Support lead generation, client acquisition, proposal writing, and sales follow-ups for web, mobile, SaaS, AI, blockchain, cloud, and custom software opportunities.",
+        "Use bidding portals, LinkedIn outreach, campaign follow-ups, and prospect research to identify relevant project opportunities and open qualified sales conversations.",
+        "Coordinate requirement clarification, scope notes, proposal positioning, and handoff details so prospects move cleanly from discussion to delivery planning."
+      ]
+    },
+    {
+      role: "Bidding Portal and Outreach Specialist",
+      company: "Remote IT sales pipeline support",
+      period: "Recent focus",
+      points: [
+        "Manage opportunity research and tailored proposal drafting across Upwork, Fiverr, PeoplePerHour, Guru, and similar business development channels.",
+        "Track responses, follow-ups, client requirements, budget signals, and next steps so sales activity stays organized and measurable.",
+        "Improve bid quality by connecting the client's business problem with practical software outcomes instead of generic service descriptions."
+      ]
+    },
+    {
+      role: "Proposal and Client Communication Support",
+      company: "B2B software services",
+      period: "Ongoing",
+      points: [
+        "Prepare clearer proposal direction for custom software, SaaS, automation, mobile app, web app, data, cloud, and platform requirements.",
+        "Support client communication with practical discovery questions, commercial positioning, follow-up discipline, and relationship management.",
+        "Help sales and technical teams stay aligned on client expectations, project feasibility, priorities, and delivery readiness."
+      ]
+    }
+  ],
+  resumeSkillGroups: [
+    {
+      title: "Business Development",
+      items: ["Lead generation", "Client acquisition", "B2B sales", "Strategic partnerships", "CRM follow-ups"]
+    },
+    {
+      title: "Sales Channels",
+      items: ["Upwork", "Fiverr", "PeoplePerHour", "Guru", "LinkedIn outreach", "Outbound campaigns"]
+    },
+    {
+      title: "Sales Execution",
+      items: ["Proposal writing", "Client discovery", "Requirement analysis", "Negotiation", "Pipeline tracking"]
+    },
+    {
+      title: "Technology Positioning",
+      items: ["Web apps", "Mobile apps", "SaaS", "AI/ML", "Blockchain", "Cloud and DevOps"]
+    }
+  ],
+  accomplishments: [
+    "Generated 67K+ USD in business development influenced revenue through lead generation, proposals, and client follow-up support.",
+    "Built practical outreach coverage across bidding portals, LinkedIn, and campaign-led prospecting for software service opportunities.",
+    "Helped position projects across SaaS, AI, blockchain, MERN, PHP, Python, mobile, cloud, DevOps, and custom web development tracks."
+  ],
   homeHighlights: [
     {
       title: "IT Lead Generation",

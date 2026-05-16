@@ -1,80 +1,42 @@
 <svg width="1200" height="820" viewBox="0 0 1200 820" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="92" y1="76" x2="1108" y2="724" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0F2F33"/>
-      <stop offset="1" stop-color="#101826"/>
-    </linearGradient>
-    <linearGradient id="card" x1="142" y1="130" x2="1036" y2="642" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F8FFFB"/>
-      <stop offset="1" stop-color="#DDEFE8"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="176" y1="552" x2="978" y2="162" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#4FE3A5"/>
-      <stop offset="0.48" stop-color="#4DA3FF"/>
-      <stop offset="1" stop-color="#F5C451"/>
-    </linearGradient>
-    <filter id="shadow" x="40" y="40" width="1120" height="740" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#071819" flood-opacity="0.28"/>
-    </filter>
-  </defs>
+  <rect x="22" y="22" width="1156" height="776" rx="28" fill="#FFFDF7" stroke="#151515" stroke-width="8"/>
+  <rect x="86" y="86" width="1028" height="120" rx="18" fill="#F0BD31" stroke="#151515" stroke-width="6"/>
+  <circle cx="146" cy="146" r="18" fill="#EF6B4A" stroke="#151515" stroke-width="5"/>
+  <circle cx="204" cy="146" r="18" fill="#7BBF72" stroke="#151515" stroke-width="5"/>
+  <circle cx="262" cy="146" r="18" fill="#4F7FB7" stroke="#151515" stroke-width="5"/>
+  <rect x="830" y="122" width="214" height="48" rx="24" fill="#FFFDF7" stroke="#151515" stroke-width="5"/>
+  <text x="864" y="154" fill="#151515" font-family="Arial, sans-serif" font-size="22" font-weight="800">PIPELINE</text>
 
-  <rect width="1200" height="820" rx="48" fill="#EFF6F3"/>
-  <path d="M112 612C232 520 348 526 464 598C574 666 718 662 842 574C952 496 1024 504 1104 560V726H112V612Z" fill="#DCEBE5"/>
-  <rect x="86" y="78" width="1028" height="650" rx="46" fill="url(#bg)"/>
-  <path d="M134 648C270 546 396 542 526 620C650 694 804 680 936 574C1008 516 1052 502 1114 520V728H134V648Z" fill="#143C3E"/>
-  <path d="M160 166H1040" stroke="#24575A" stroke-width="2" stroke-dasharray="8 14"/>
-  <path d="M160 624H1040" stroke="#24575A" stroke-width="2" stroke-dasharray="8 14"/>
+  <rect x="92" y="262" width="250" height="392" rx="22" fill="#0E766D" stroke="#151515" stroke-width="6"/>
+  <circle cx="217" cy="360" r="62" fill="#EF6B4A" stroke="#151515" stroke-width="6"/>
+  <text x="166" y="376" fill="#FFFDF7" font-family="Arial, sans-serif" font-size="42" font-weight="900">LR</text>
+  <rect x="132" y="476" width="170" height="42" rx="10" fill="#FFFDF7" stroke="#151515" stroke-width="5"/>
+  <rect x="132" y="544" width="130" height="42" rx="10" fill="#FFFDF7" stroke="#151515" stroke-width="5"/>
+  <rect x="132" y="612" width="150" height="42" rx="10" fill="#FFFDF7" stroke="#151515" stroke-width="5"/>
 
-  <g filter="url(#shadow)">
-    <rect x="144" y="126" width="912" height="514" rx="34" fill="url(#card)"/>
-    <rect x="144" y="126" width="912" height="70" rx="34" fill="#FCFFFD"/>
-    <rect x="144" y="166" width="912" height="30" fill="#FCFFFD"/>
-    <circle cx="198" cy="161" r="10" fill="#F17F5B"/>
-    <circle cx="232" cy="161" r="10" fill="#F5C451"/>
-    <circle cx="266" cy="161" r="10" fill="#4FE3A5"/>
-    <rect x="820" y="148" width="164" height="26" rx="13" fill="#E7F3EE"/>
-    <text x="844" y="167" fill="#176653" font-family="Arial, sans-serif" font-size="16" font-weight="700">Pipeline CRM</text>
+  <rect x="408" y="262" width="258" height="160" rx="18" fill="#B9D7FF" stroke="#151515" stroke-width="6"/>
+  <text x="442" y="318" fill="#151515" font-family="Arial, sans-serif" font-size="28" font-weight="900">Research</text>
+  <text x="442" y="360" fill="#151515" font-family="Arial, sans-serif" font-size="20" font-weight="700">Target accounts</text>
+  <rect x="442" y="382" width="146" height="18" rx="9" fill="#151515"/>
 
-    <rect x="188" y="232" width="248" height="338" rx="24" fill="#102F33"/>
-    <circle cx="248" cy="296" r="42" fill="#244D50"/>
-    <path d="M224 306C236 326 262 326 274 306" stroke="#A9F4D0" stroke-width="8" stroke-linecap="round"/>
-    <circle cx="235" cy="288" r="5" fill="#A9F4D0"/>
-    <circle cx="263" cy="288" r="5" fill="#A9F4D0"/>
-    <text x="310" y="288" fill="#F8FFFB" font-family="Arial, sans-serif" font-size="24" font-weight="700">Laxmidas</text>
-    <text x="310" y="320" fill="#A9F4D0" font-family="Arial, sans-serif" font-size="16">Business Development Executive</text>
-    <rect x="220" y="374" width="184" height="46" rx="16" fill="#1B494D"/>
-    <text x="246" y="404" fill="#F8FFFB" font-family="Arial, sans-serif" font-size="18" font-weight="700">Client Discovery</text>
-    <rect x="220" y="440" width="146" height="46" rx="16" fill="#1B494D"/>
-    <text x="246" y="470" fill="#F8FFFB" font-family="Arial, sans-serif" font-size="18" font-weight="700">Proposal Fit</text>
-    <rect x="220" y="506" width="164" height="46" rx="16" fill="#1B494D"/>
-    <text x="246" y="536" fill="#F8FFFB" font-family="Arial, sans-serif" font-size="18" font-weight="700">Sales Follow-up</text>
+  <rect x="720" y="262" width="330" height="160" rx="18" fill="#9FDAA0" stroke="#151515" stroke-width="6"/>
+  <text x="754" y="318" fill="#151515" font-family="Arial, sans-serif" font-size="28" font-weight="900">Outreach</text>
+  <text x="754" y="360" fill="#151515" font-family="Arial, sans-serif" font-size="20" font-weight="700">LinkedIn and portals</text>
+  <rect x="754" y="382" width="190" height="18" rx="9" fill="#151515"/>
 
-    <rect x="478" y="232" width="260" height="150" rx="24" fill="#FFFFFF"/>
-    <text x="512" y="278" fill="#102F33" font-family="Arial, sans-serif" font-size="24" font-weight="700">Qualified Leads</text>
-    <text x="512" y="316" fill="#596A64" font-family="Arial, sans-serif" font-size="18">Discovery calls, replies, and fit checks</text>
-    <rect x="512" y="342" width="154" height="12" rx="6" fill="#D8EAE3"/>
-    <rect x="512" y="342" width="112" height="12" rx="6" fill="#4FE3A5"/>
+  <rect x="408" y="486" width="300" height="168" rx="18" fill="#FFB49F" stroke="#151515" stroke-width="6"/>
+  <text x="442" y="548" fill="#151515" font-family="Arial, sans-serif" font-size="28" font-weight="900">Qualify</text>
+  <text x="442" y="590" fill="#151515" font-family="Arial, sans-serif" font-size="20" font-weight="700">Scope, budget, fit</text>
+  <rect x="442" y="612" width="174" height="18" rx="9" fill="#151515"/>
 
-    <rect x="772" y="232" width="240" height="150" rx="24" fill="#FFFFFF"/>
-    <text x="806" y="278" fill="#102F33" font-family="Arial, sans-serif" font-size="24" font-weight="700">Proposal Flow</text>
-    <rect x="806" y="310" width="142" height="14" rx="7" fill="#D8EAE3"/>
-    <rect x="806" y="342" width="108" height="14" rx="7" fill="#D8EAE3"/>
-    <rect x="954" y="310" width="28" height="46" rx="14" fill="#F5C451"/>
+  <rect x="762" y="486" width="288" height="168" rx="18" fill="#F0BD31" stroke="#151515" stroke-width="6"/>
+  <text x="796" y="548" fill="#151515" font-family="Arial, sans-serif" font-size="28" font-weight="900">Convert</text>
+  <text x="796" y="590" fill="#151515" font-family="Arial, sans-serif" font-size="20" font-weight="700">Proposal follow-up</text>
+  <rect x="796" y="612" width="174" height="18" rx="9" fill="#151515"/>
 
-    <rect x="478" y="416" width="534" height="154" rx="24" fill="#FFFFFF"/>
-    <text x="512" y="462" fill="#102F33" font-family="Arial, sans-serif" font-size="24" font-weight="700">Sales Pipeline Movement</text>
-    <path d="M520 526C592 474 646 514 704 482C766 448 822 466 900 430" stroke="#D8EAE3" stroke-width="18" stroke-linecap="round"/>
-    <path d="M520 526C592 474 646 514 704 482C766 448 822 466 900 430" stroke="url(#accent)" stroke-width="10" stroke-linecap="round"/>
-    <circle cx="520" cy="526" r="13" fill="#4FE3A5"/>
-    <circle cx="704" cy="482" r="13" fill="#4DA3FF"/>
-    <circle cx="900" cy="430" r="13" fill="#F5C451"/>
-    <rect x="512" y="542" width="118" height="12" rx="6" fill="#D8EAE3"/>
-    <rect x="662" y="542" width="118" height="12" rx="6" fill="#D8EAE3"/>
-    <rect x="812" y="542" width="118" height="12" rx="6" fill="#D8EAE3"/>
-  </g>
-
-  <rect x="622" y="612" width="322" height="64" rx="24" fill="#F8FFFB" opacity="0.96"/>
-  <text x="656" y="652" fill="#102F33" font-family="Arial, sans-serif" font-size="22" font-weight="700">Lead generation to signed opportunity</text>
-  <path d="M944 644H1012" stroke="#4FE3A5" stroke-width="10" stroke-linecap="round"/>
-  <path d="M988 622L1012 644L988 666" stroke="#4FE3A5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M342 342H408" stroke="#151515" stroke-width="8" stroke-linecap="round"/>
+  <path d="M666 342H720" stroke="#151515" stroke-width="8" stroke-linecap="round"/>
+  <path d="M708 570H762" stroke="#151515" stroke-width="8" stroke-linecap="round"/>
+  <path d="M540 422V486" stroke="#151515" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1036 570L1084 570" stroke="#151515" stroke-width="8" stroke-linecap="round"/>
 </svg>
