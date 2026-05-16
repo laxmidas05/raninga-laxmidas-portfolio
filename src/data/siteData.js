@@ -32,7 +32,7 @@ export const siteData = {
   metrics: [
     { value: "2+ Years", label: "business development experience" },
     { value: "Pipeline Focus", label: "lead generation, proposals, and follow-ups" },
-    { value: "20+", label: "qualified solution conversations" },
+    { value: "67K+ USD", label: "revenue generated through BD support" },
     { value: "B2B Focus", label: "software services, SaaS, and digital solutions" }
   ],
   homeHighlights: [
