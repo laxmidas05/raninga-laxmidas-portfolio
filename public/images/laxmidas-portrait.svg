@@ -1,0 +1,28 @@
+<svg width="1200" height="1500" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated professional portrait of Laxmidas Raninga</title>
+  <desc id="desc">A clean editorial-style illustrated business portrait for a personal portfolio website.</desc>
+  <rect width="1200" height="1500" fill="#DDE8D8"/>
+  <path d="M0 1215C138 1127 285 1082 441 1080H759C918 1082 1065 1128 1200 1215V1500H0V1215Z" fill="#111C28"/>
+  <path d="M363 1068C404 1009 484 976 600 976C716 976 796 1009 837 1068L886 1500H314L363 1068Z" fill="#EEF4EA"/>
+  <path d="M423 1102C473 1059 532 1038 600 1038C668 1038 727 1059 777 1102L724 1500H476L423 1102Z" fill="#117A6E"/>
+  <path d="M500 950H700V1100C700 1162 655 1210 600 1210C545 1210 500 1162 500 1100V950Z" fill="#B87555"/>
+  <path d="M364 502C364 347 462 244 600 244C738 244 836 347 836 502V681C836 833 738 947 600 947C462 947 364 833 364 681V502Z" fill="#C98662"/>
+  <path d="M364 566C364 366 470 226 600 226C730 226 836 366 836 566V602C797 509 719 459 600 459C481 459 403 509 364 602V566Z" fill="#161C24"/>
+  <path d="M347 615C309 622 287 658 296 704C305 749 337 780 374 774L347 615Z" fill="#C98662"/>
+  <path d="M853 615C891 622 913 658 904 704C895 749 863 780 826 774L853 615Z" fill="#C98662"/>
+  <path d="M468 612C494 586 534 586 560 612" stroke="#161C24" stroke-width="18" stroke-linecap="round"/>
+  <path d="M640 612C666 586 706 586 732 612" stroke="#161C24" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="514" cy="662" r="15" fill="#101820"/>
+  <circle cx="686" cy="662" r="15" fill="#101820"/>
+  <path d="M597 666C584 717 576 759 600 759C624 759 616 717 603 666" stroke="#A45F45" stroke-width="14" stroke-linecap="round"/>
+  <path d="M514 826C561 860 640 860 686 826" stroke="#7B3F34" stroke-width="18" stroke-linecap="round"/>
+  <path d="M434 538C514 495 688 495 766 538" stroke="#161C24" stroke-width="52" stroke-linecap="round"/>
+  <path d="M330 498C342 310 450 173 600 173C750 173 858 310 870 498C792 368 703 311 600 311C497 311 408 368 330 498Z" fill="#161C24"/>
+  <path d="M222 1178C304 1121 393 1083 488 1064L600 1500H0V1314C60 1265 134 1220 222 1178Z" fill="#172433"/>
+  <path d="M978 1178C896 1121 807 1083 712 1064L600 1500H1200V1314C1140 1265 1066 1220 978 1178Z" fill="#172433"/>
+  <path d="M420 1072L600 1500L780 1072" stroke="#D7B06D" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="975" cy="214" r="78" fill="#117A6E" fill-opacity="0.14"/>
+  <circle cx="220" cy="285" r="54" fill="#B6752D" fill-opacity="0.16"/>
+  <path d="M970 1034C1018 1084 1056 1145 1082 1216" stroke="#A94D36" stroke-width="18" stroke-linecap="round"/>
+  <path d="M168 989C212 1040 246 1100 270 1167" stroke="#117A6E" stroke-width="18" stroke-linecap="round"/>
+</svg>

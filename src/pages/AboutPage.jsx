@@ -9,9 +9,9 @@ function AboutPage() {
         <div className="container page-hero-grid">
           <div>
             <p className="eyebrow">About</p>
-            <h1>About my IT business development and software sales experience.</h1>
+            <h1>About my business development experience in IT services.</h1>
             <p className="page-intro">
-              I help software businesses create better sales conversations through bidding portals, LinkedIn outreach, campaigns, proposal writing, and qualified client follow-ups.
+              I have 2+ years of experience as a BDE, working across inbound and outbound sales, LinkedIn Sales Navigator, Upwork, cold and warm email, referrals, proposals, vendor coordination, and client follow-ups.
             </p>
           </div>
           <div className="profile-card about-profile">
@@ -36,7 +36,7 @@ function AboutPage() {
         <div className="container two-column">
           <article className="content-card about-card">
             <p className="eyebrow">Story</p>
-            <h2>Turning lead generation activity into qualified software service opportunities.</h2>
+            <h2>Turning outreach and inbound interest into qualified IT service opportunities.</h2>
             <div className="stacked-copy">
               {siteData.aboutStory.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
@@ -60,8 +60,8 @@ function AboutPage() {
       <section className="section-block accent-band">
         <SectionHeading
           eyebrow="Business development experience"
-          title="Recent work across prospecting, proposals, sales follow-ups, and client relationship growth."
-          intro="My work centers on prospect research, bidding portal activity, LinkedIn outreach, campaign follow-ups, proposal support, and practical handoff into delivery conversations."
+          title="Recent work across prospecting, proposals, vendor coordination, and client relationship growth."
+          intro="My work centers on prospect research, inbound lead handling, LinkedIn Sales Navigator, Upwork, email follow-ups, referral conversations, proposal support, and practical handoff into delivery."
         />
         <div className="container timeline">
           {siteData.timeline.map((item) => (
@@ -80,7 +80,7 @@ function AboutPage() {
         <div className="container cta-card">
           <div>
             <p className="eyebrow">Next step</p>
-            <h2>Hire IT business development support for stronger lead generation and client conversations.</h2>
+            <h2>Hire BDE support for stronger lead generation, client acquisition, and sales coordination.</h2>
           </div>
           <ActionButtons actions={primaryActions} />
         </div>

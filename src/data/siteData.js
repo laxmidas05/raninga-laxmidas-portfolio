@@ -2,13 +2,14 @@ export const siteData = {
   profile: {
     name: "Laxmidas Raninga",
     role: "Business Development Executive",
-    location: "Remote business development support for software and IT service companies",
+    location: "Remote BDE support for IT companies and startups",
     email: "raningalaxmidas@gmail.com",
     phone: "+91 74053 52700",
     whatsapp: "https://wa.me/917405352700",
     linkedin: "https://www.linkedin.com/in/laxmidas-raninga-business-develoment/",
+    image: "/images/laxmidas-portrait.svg",
     shortBio:
-      "Business Development Executive helping software companies build qualified pipelines, stronger proposals, and better client conversations."
+      "Business Development Executive with 2+ years in IT sales, inbound and outbound lead handling, vendor coordination, and client acquisition across the UK and US."
   },
   navigation: [
     { label: "Home", path: "/" },
@@ -19,74 +20,59 @@ export const siteData = {
   ],
   hero: {
     eyebrow: "Business Development Executive for IT Services",
-    heading: "IT business development, lead generation, and client acquisition for software companies.",
+    heading: "BDE support for IT companies that need real client conversations and closed business.",
     summary:
-      "I help software and IT service teams create qualified opportunities, manage sales conversations, write clearer proposals, and connect client requirements with the right digital solution.",
+      "I work across inbound and outbound business development using LinkedIn Sales Navigator, Upwork, cold and warm email, referrals, and direct follow-ups. In 2+ years, I have helped close 42K+ USD in deals with clients from the UK and the US.",
     rotatingFocus: [
-      "IT lead generation",
-      "Client acquisition",
-      "Proposal writing",
-      "B2B software sales"
+      "Inbound lead handling",
+      "Outbound prospecting",
+      "Vendor management",
+      "IT client acquisition"
     ]
   },
   metrics: [
-    { value: "2+ Years", label: "business development experience" },
-    { value: "Pipeline Focus", label: "lead generation, proposals, and follow-ups" },
-    { value: "67K+ USD", label: "revenue generated through BD support" },
-    { value: "B2B Focus", label: "software services, SaaS, and digital solutions" }
+    { value: "2+ Years", label: "hands-on business development experience" },
+    { value: "42K+ USD", label: "closed deal value through IT sales support" },
+    { value: "UK & US", label: "client markets handled through active sales work" },
+    { value: "Inbound + Outbound", label: "lead handling across multiple channels" }
   ],
   professionalSummary:
-    "Business Development Executive focused on IT services, lead generation, bidding portals, LinkedIn outreach, campaign follow-ups, proposal writing, and client acquisition. I help software companies turn scattered prospecting activity into qualified conversations, practical proposals, and clearer handoffs for delivery teams.",
+    "Business Development Executive with 2+ years of experience in IT services sales. I have worked with startups and software teams on inbound leads, outbound prospecting, proposal conversations, client follow-ups, vendor coordination, and deal closure. My work has included clients from the UK and the US, with 42K+ USD in successfully closed deals.",
   profileSnapshot: [
-    { label: "Current focus", value: "IT business development and software sales" },
-    { label: "Primary channels", value: "Upwork, Fiverr, PPH, Guru, LinkedIn, campaigns" },
-    { label: "Support model", value: "Full-time, part-time, dedicated, or contract" },
-    { label: "Location", value: "Remote support for Indian and global software teams" }
+    { label: "Current focus", value: "Business development for IT services and startups" },
+    { label: "Primary channels", value: "LinkedIn Sales Navigator, Upwork, email, referrals, inbound leads" },
+    { label: "Sales motion", value: "Inbound qualification, outbound prospecting, follow-ups, proposals" },
+    { label: "Additional strength", value: "Vendor management and startup coordination" }
   ],
   workHistory: [
     {
-      role: "Business Development Executive",
-      company: "Software and IT service growth support",
-      period: "Current",
+      role: "Self Employed",
+      company: "Independent IT business development support",
+      period: "LinkedIn Experience",
+      location: "Ahmedabad, Gujarat, India",
       points: [
-        "Support lead generation, client acquisition, proposal writing, and sales follow-ups for web, mobile, SaaS, AI, blockchain, cloud, and custom software opportunities.",
-        "Use bidding portals, LinkedIn outreach, campaign follow-ups, and prospect research to identify relevant project opportunities and open qualified sales conversations.",
-        "Coordinate requirement clarification, scope notes, proposal positioning, and handoff details so prospects move cleanly from discussion to delivery planning."
-      ]
-    },
-    {
-      role: "Bidding Portal and Outreach Specialist",
-      company: "Remote IT sales pipeline support",
-      period: "Recent focus",
-      points: [
-        "Manage opportunity research and tailored proposal drafting across Upwork, Fiverr, PeoplePerHour, Guru, and similar business development channels.",
-        "Track responses, follow-ups, client requirements, budget signals, and next steps so sales activity stays organized and measurable.",
-        "Improve bid quality by connecting the client's business problem with practical software outcomes instead of generic service descriptions."
-      ]
-    },
-    {
-      role: "Proposal and Client Communication Support",
-      company: "B2B software services",
-      period: "Ongoing",
-      points: [
-        "Prepare clearer proposal direction for custom software, SaaS, automation, mobile app, web app, data, cloud, and platform requirements.",
-        "Support client communication with practical discovery questions, commercial positioning, follow-up discipline, and relationship management.",
-        "Help sales and technical teams stay aligned on client expectations, project feasibility, priorities, and delivery readiness."
+        "Support startups and IT service companies with inbound and outbound business development across software, web, SaaS, cloud, AI, automation, and custom development opportunities.",
+        "Use LinkedIn Sales Navigator, Upwork, cold email, warm email, referrals, and direct follow-ups to create and manage sales conversations.",
+        "Handle early client communication, requirement understanding, proposal direction, vendor coordination, and practical handoff notes for delivery teams."
       ]
     }
   ],
   resumeSkillGroups: [
     {
       title: "Business Development",
-      items: ["Lead generation", "Client acquisition", "B2B sales", "Strategic partnerships", "CRM follow-ups"]
+      items: ["Lead generation", "Client acquisition", "Inbound sales", "Outbound sales", "B2B sales", "CRM follow-ups"]
     },
     {
       title: "Sales Channels",
-      items: ["Upwork", "Fiverr", "PeoplePerHour", "Guru", "LinkedIn outreach", "Outbound campaigns"]
+      items: ["LinkedIn Sales Navigator", "Upwork", "Cold email", "Warm email", "Referrals", "Direct outreach"]
     },
     {
       title: "Sales Execution",
-      items: ["Proposal writing", "Client discovery", "Requirement analysis", "Negotiation", "Pipeline tracking"]
+      items: ["Proposal writing", "Client discovery", "Requirement analysis", "Negotiation", "Pipeline tracking", "Deal closure"]
+    },
+    {
+      title: "Operations",
+      items: ["Vendor management", "Startup coordination", "Client communication", "Delivery handoff", "Partner follow-ups"]
     },
     {
       title: "Technology Positioning",
@@ -94,47 +80,50 @@ export const siteData = {
     }
   ],
   accomplishments: [
-    "Generated 67K+ USD in business development influenced revenue through lead generation, proposals, and client follow-up support.",
-    "Built practical outreach coverage across bidding portals, LinkedIn, and campaign-led prospecting for software service opportunities.",
-    "Helped position projects across SaaS, AI, blockchain, MERN, PHP, Python, mobile, cloud, DevOps, and custom web development tracks."
+    "Closed 42K+ USD in IT service deals through consistent prospecting, follow-ups, proposal support, and client communication.",
+    "Managed business conversations with clients from the UK and the US across software, web, SaaS, and custom development requirements.",
+    "Worked closely with startups where vendor management, fast coordination, and clear handoffs were part of the sales process."
   ],
   homeHighlights: [
     {
       title: "IT Lead Generation",
       summary:
-        "Build a relevant prospect pipeline for web, mobile, SaaS, AI, blockchain, and custom software service opportunities."
+        "Build and maintain a focused pipeline for web, mobile, SaaS, AI, automation, and custom software service opportunities."
     },
     {
       title: "Client Acquisition",
       summary:
-        "Move prospects from first response to qualified opportunity through discovery, positioning, and consistent sales follow-up."
+        "Move prospects from first reply to real opportunity through discovery, positioning, proposals, and steady follow-up."
     },
     {
-      title: "Proposal Writing",
+      title: "Vendor & Client Coordination",
       summary:
-        "Create clearer, client-focused proposals that connect business problems with practical software delivery outcomes."
+        "Coordinate with clients, internal teams, and vendors so expectations, scope, pricing, and next steps stay clear."
     }
   ],
   aboutStory: [
-    "I work at the point where prospect research, outreach, proposal writing, and client requirements need to turn into real business opportunities.",
-    "My focus is IT business development: finding relevant projects, bidding on portals, starting conversations through LinkedIn, running campaign follow-ups, and positioning software services in a clear commercial way.",
-    "That means stronger lead quality, sharper proposals, consistent follow-ups, better client communication, and smoother handoff between sales conversations and technical delivery."
+    "I work as a Business Development Executive for IT services, with more than 2 years of experience across inbound and outbound sales.",
+    "My day-to-day work includes prospect research, LinkedIn Sales Navigator outreach, Upwork bidding, cold and warm email follow-ups, referral handling, client discovery, proposal support, and closing coordination.",
+    "I have helped close 42K+ USD in deals and have handled clients from the UK and the US. Because I have worked with startups, I also understand vendor management, quick coordination, and the need to keep sales and delivery expectations practical."
   ],
   expertise: [
     "IT business development",
     "Lead generation",
     "Client acquisition",
+    "Inbound sales",
+    "Outbound sales",
+    "LinkedIn Sales Navigator",
     "Upwork bidding",
-    "Fiverr",
-    "PeoplePerHour (PPH)",
-    "Guru",
-    "LinkedIn outreach",
-    "Campaign follow-ups",
+    "Cold email",
+    "Warm email",
+    "Referral leads",
     "B2B sales",
     "SaaS sales",
     "Proposal writing",
     "Negotiation",
     "CRM follow-ups",
+    "Deal closure",
+    "Vendor management",
     "Strategic partnerships",
     "Client communication"
   ],
@@ -142,32 +131,32 @@ export const siteData = {
     {
       title: "IT Business Development",
       summary:
-        "Create business opportunities by connecting software capabilities with the right client needs and market direction."
+        "Create and manage business opportunities by connecting IT service capabilities with the right client needs."
     },
     {
-      title: "Bidding Portal Management",
+      title: "Upwork Bidding",
       summary:
-        "Find relevant projects, prepare tailored bids, manage replies, and support follow-ups across Upwork, Fiverr, PPH, and Guru."
+        "Find relevant projects, write tailored bids, manage replies, and keep follow-ups organized until the opportunity is qualified."
     },
     {
-      title: "LinkedIn Outreach",
+      title: "LinkedIn Sales Navigator Outreach",
       summary:
-        "Build targeted prospect lists, start relevant conversations, maintain follow-up rhythm, and turn network activity into sales opportunities."
+        "Build targeted prospect lists, start relevant conversations, and turn network activity into real sales opportunities."
     },
     {
-      title: "Campaign-Led Prospecting",
+      title: "Email Outreach",
       summary:
-        "Support outreach campaigns with audience research, messaging angles, response tracking, and qualified meeting generation."
+        "Run cold and warm email communication with clear messaging, response tracking, and follow-up discipline."
     },
     {
-      title: "Lead Generation",
+      title: "Inbound Lead Handling",
       summary:
-        "Build qualified prospect pipelines through targeted outreach, research, follow-ups, and opportunity tracking."
+        "Respond to incoming leads, understand requirements, qualify fit, and move strong prospects toward the next sales step."
     },
     {
-      title: "Client Acquisition",
+      title: "Outbound Prospecting",
       summary:
-        "Move prospects from first conversation to active opportunity with clear positioning, discovery, and value alignment."
+        "Use research, outreach, referrals, and follow-ups to create new conversations with relevant decision-makers."
     },
     {
       title: "B2B Sales",
@@ -175,7 +164,7 @@ export const siteData = {
         "Support consultative selling for startups, agencies, and businesses that need web, software, SaaS, or technical teams."
     },
     {
-      title: "Web & Software Solution Sales",
+      title: "Software Solution Sales",
       summary:
         "Present web apps, mobile apps, custom software, CRM, ERP, and platform solutions in a business-focused way."
     },
@@ -185,9 +174,9 @@ export const siteData = {
         "Support SaaS conversations around product fit, demos, subscription value, onboarding needs, and long-term growth."
     },
     {
-      title: "Client Relationship Management",
+      title: "Vendor Management",
       summary:
-        "Maintain strong client communication, requirement clarity, trust, and long-term account opportunities."
+        "Coordinate with vendors and startup teams so pricing, capability, delivery availability, and expectations stay aligned."
     },
     {
       title: "Proposal & Negotiation",
@@ -197,33 +186,33 @@ export const siteData = {
     {
       title: "Strategic Partnerships",
       summary:
-        "Build partner relationships that create mutual growth through referrals, delivery collaboration, and market access."
+        "Build partner and referral relationships that create new opportunities through trust, collaboration, and market access."
     }
   ],
   acquisitionChannels: [
     {
+      title: "LinkedIn Sales Navigator",
+      summary: "Targeted prospect research, connection outreach, decision-maker mapping, and relationship-led follow-ups."
+    },
+    {
       title: "Upwork",
-      summary: "Targeted project search, bid writing, profile positioning, reply handling, and follow-up tracking."
+      summary: "Relevant project search, bid writing, profile positioning, reply handling, and follow-up tracking."
     },
     {
-      title: "Fiverr",
-      summary: "Lead response support, service positioning, buyer communication, and conversion-focused follow-ups."
+      title: "Cold Email",
+      summary: "Outbound messaging, response tracking, follow-up sequences, and practical meeting generation."
     },
     {
-      title: "PPH",
-      summary: "PeoplePerHour opportunity research, proposal drafting, client messaging, and pipeline organization."
+      title: "Warm Email",
+      summary: "Follow-ups with known contacts, previous conversations, reactivation leads, and proposal discussions."
     },
     {
-      title: "Guru",
-      summary: "Relevant job discovery, tailored proposals, portfolio-fit messaging, and deal conversation support."
+      title: "Referrals",
+      summary: "Referral handling, partner communication, trust-based introductions, and relationship management."
     },
     {
-      title: "LinkedIn",
-      summary: "Prospect research, connection outreach, relationship building, and consultative sales conversations."
-    },
-    {
-      title: "Campaigns",
-      summary: "Outbound campaign planning, message testing, response follow-ups, and qualified meeting support."
+      title: "Inbound Leads",
+      summary: "Lead response, requirement discovery, qualification, proposal direction, and conversion follow-ups."
     }
   ],
   engagementModels: ["Full-Time", "Part-Time", "Dedicated", "Contract"],
@@ -328,11 +317,11 @@ export const siteData = {
   process: [
     {
       title: "Research",
-      summary: "Identify target industries, buyer profiles, active project needs, and strongest service positioning."
+      summary: "Identify target industries, buyer profiles, active project needs, vendor fit, and strongest service positioning."
     },
     {
       title: "Reach",
-      summary: "Use bidding portals, LinkedIn outreach, and campaigns to start relevant business conversations."
+      summary: "Use LinkedIn Sales Navigator, Upwork, email, referrals, and follow-ups to start relevant conversations."
     },
     {
       title: "Qualify",
@@ -340,10 +329,40 @@ export const siteData = {
     },
     {
       title: "Convert",
-      summary: "Support proposals, negotiation, client communication, and handoff into the delivery workflow."
+      summary: "Support proposals, negotiation, client communication, vendor coordination, and delivery handoff."
     }
   ],
   caseStudies: [
+    {
+      slug: "ai-agent-business-automation",
+      category: "AI Agent / Automation",
+      title: "AI agent solution for business workflow automation and faster response handling",
+      image: "/images/case-ai.svg",
+      overview:
+        "A business needed a practical AI agent concept that could support repetitive communication, collect useful context, and reduce manual follow-up effort.",
+      challenge:
+        "The requirement needed to be positioned carefully because the client wanted AI support, but also needed clarity on what the agent should handle, when a human should step in, and how the workflow would stay reliable.",
+      approach:
+        "I helped shape the conversation around use cases, user intent, response flow, escalation logic, integration needs, and the business value of using an AI agent instead of a generic chatbot.",
+      outcome:
+        "The opportunity became easier to present, scope, and move forward with a clearer automation direction, stronger client understanding, and more practical delivery expectations.",
+      tags: ["AI agent", "Workflow automation", "Lead response", "Business automation"]
+    },
+    {
+      slug: "odoo-redesign-business-operations",
+      category: "Odoo / ERP Redesign",
+      title: "Odoo redesign for cleaner operations, better usability, and stronger business visibility",
+      image: "/images/case-saas.svg",
+      overview:
+        "A business wanted to improve its Odoo experience so internal users could manage daily operations with less confusion and better process visibility.",
+      challenge:
+        "The existing setup had usability gaps, unclear flows, and scattered operational touchpoints, making it harder for teams to use Odoo smoothly across departments.",
+      approach:
+        "I supported the requirement discussion around user roles, module priorities, workflow clarity, dashboard needs, reporting expectations, and a redesign direction that matched real business usage.",
+      outcome:
+        "The Odoo redesign conversation moved from a broad improvement request into a clearer plan focused on usability, process alignment, and measurable operational value.",
+      tags: ["Odoo", "ERP redesign", "UX improvement", "Operations"]
+    },
     {
       slug: "saas-operations-platform",
       category: "SaaS / Operations",
@@ -501,65 +520,81 @@ export const siteData = {
       year: "Now",
       title: "Business Development Executive",
       summary:
-        "Working on IT business development, bidding portal outreach, LinkedIn prospecting, lead conversations, proposals, and solution positioning."
+        "Working on inbound and outbound IT business development, LinkedIn Sales Navigator outreach, Upwork bidding, email follow-ups, client conversations, proposals, and deal closure."
     },
     {
       year: "Recent Focus",
-      title: "Bidding portals, outreach, and sales pipeline",
+      title: "UK and US client acquisition",
       summary:
-        "Supporting opportunities across Upwork, Fiverr, PPH, Guru, LinkedIn, campaigns, and software service requirements across multiple industries."
+        "Supporting opportunities with clients from the UK and the US across software service requirements, startup needs, and custom development discussions."
     },
     {
       year: "Ongoing",
-      title: "Client relationship growth",
+      title: "Vendor and client coordination",
       summary:
-        "Helping maintain stronger client communication, practical scope conversations, and long-term account opportunities."
+        "Helping maintain clear communication between clients, vendors, and delivery teams so scope, pricing, and expectations stay practical."
     }
   ],
   insights: [
     {
       title: "Good bids need specific client context",
       summary:
-        "A stronger proposal connects the client's pain, desired outcome, budget signal, and a believable delivery path."
+        "A stronger proposal connects the client's problem, expected outcome, budget signal, and a delivery path the team can actually support."
     },
     {
-      title: "Follow-up discipline creates pipeline value",
+      title: "Follow-up discipline closes more deals",
       summary:
-        "Most opportunities need structured follow-ups, clear notes, and timely next steps before they become serious conversations."
+        "Most opportunities need structured follow-ups, clear notes, and timely next steps before they become serious sales conversations."
     },
     {
-      title: "Sales and delivery must stay connected",
+      title: "Sales, vendors, and delivery must stay connected",
       summary:
-        "Client expectations are easier to manage when business conversations are aligned with real technical scope and execution capacity."
+        "Client expectations are easier to manage when sales conversations are aligned with vendor capability, technical scope, and delivery capacity."
     }
   ],
   faq: [
     {
-      question: "Do you work only with startups?",
-      answer: "No. I also work with growing businesses that need product direction, solution planning, or delivery support."
+      question: "What kind of companies do you support?",
+      answer: "I support software agencies, SaaS teams, startups, and growing IT service companies that need consistent prospecting, lead handling, proposal support, and client acquisition."
     },
     {
-      question: "Can you help before development starts?",
-      answer: "Yes. I can support lead qualification, discovery, proposal preparation, scoping, and handoff before development begins."
+      question: "Can you manage inbound and outbound business development together?",
+      answer: "Yes. I can handle inbound leads, LinkedIn Sales Navigator outreach, Upwork bidding, cold and warm email, referral follow-ups, lead tracking, and proposal preparation as one connected pipeline."
     },
     {
-      question: "Do you support global clients?",
-      answer: "Yes. I support remote business development conversations for software and IT service companies."
+      question: "Can you work with an existing sales or delivery team?",
+      answer: "Yes. I can plug into your current process and keep discovery notes, proposal context, vendor details, follow-ups, and delivery handoff information organized."
+    },
+    {
+      question: "Which engagement models do you offer?",
+      answer: "I can support full-time, part-time, dedicated, or contract business development work depending on your pipeline goals."
     }
   ]
 };
 
 export const primaryActions = [
   {
-    label: "Schedule on WhatsApp",
+    label: "30 Min Call",
     href: siteData.profile.whatsapp,
     external: true,
     variant: "primary"
   },
   {
-    label: "Send an email",
+    label: "Email",
     href: `mailto:${siteData.profile.email}`,
     external: false,
+    variant: "secondary"
+  },
+  {
+    label: "WhatsApp",
+    href: siteData.profile.whatsapp,
+    external: true,
+    variant: "secondary"
+  },
+  {
+    label: "LinkedIn",
+    href: siteData.profile.linkedin,
+    external: true,
     variant: "secondary"
   }
 ];

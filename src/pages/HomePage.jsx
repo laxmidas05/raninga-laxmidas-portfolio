@@ -1,160 +1,91 @@
-import { Link } from "react-router-dom";
 import ActionButtons from "../components/ActionButtons";
 import { primaryActions, siteData } from "../data/siteData";
 
 function HomePage() {
-  const featuredCases = siteData.caseStudies.slice(0, 3);
-  const coreServices = siteData.services.slice(0, 6);
-  const skillItems = siteData.resumeSkillGroups.flatMap((group) => group.items).slice(0, 18);
-  const channelItems = siteData.acquisitionChannels.slice(0, 6);
+  const featuredServices = siteData.services.slice(0, 6);
+  const featuredProjects = siteData.caseStudies.slice(0, 4);
+  const technologyTracks = siteData.workWithServices.slice(0, 8);
 
   return (
     <>
-      <section className="hero-section executive-hero">
-        <div className="container executive-grid">
-          <div className="executive-copy">
-            <p className="eyebrow">Business Development Executive</p>
-            <h1>{siteData.profile.name}</h1>
-            <p className="role-line">{siteData.profile.role}</p>
-            <p className="hero-lead">{siteData.professionalSummary}</p>
+      <section className="hero-section" id="top">
+        <div className="container hero-grid">
+          <div className="hero-copy">
+            <p className="eyebrow">{siteData.hero.eyebrow}</p>
+            <h1>{siteData.hero.heading}</h1>
+            <p className="hero-lead">{siteData.hero.summary}</p>
             <ActionButtons actions={primaryActions} />
           </div>
 
-          <aside className="executive-card" aria-label="Professional profile overview">
-            <div className="profile-identity">
-              <div className="profile-photo-frame">
-                <span>LR</span>
-              </div>
-              <div>
-                <p>Available for</p>
-                <h2>IT sales pipeline support</h2>
-              </div>
-            </div>
-
-            <div className="pipeline-summary">
-              {siteData.process.map((step) => (
-                <div className="pipeline-step" key={step.title}>
-                  <span>{step.title}</span>
-                  <strong>{step.summary}</strong>
+          <aside className="hero-panel" aria-label="Portfolio snapshot">
+            <p className="panel-label">Professional summary</p>
+            <h2>{siteData.profile.name}</h2>
+            <p>{siteData.professionalSummary}</p>
+            <dl className="snapshot-list">
+              {siteData.profileSnapshot.map((item) => (
+                <div key={item.label}>
+                  <dt>{item.label}</dt>
+                  <dd>{item.value}</dd>
                 </div>
               ))}
-            </div>
-
-            <div className="executive-metrics">
-              {siteData.metrics.map((metric) => (
-                <article key={metric.label}>
-                  <strong>{metric.value}</strong>
-                  <span>{metric.label}</span>
-                </article>
-              ))}
-            </div>
+            </dl>
           </aside>
         </div>
       </section>
 
-      <section className="section-block about-strip">
-        <div className="container section-title-row">
-          <div>
-            <p className="eyebrow">About Me</p>
-            <h2>Business development support for software companies that need qualified pipeline, clear proposals, and consistent follow-up.</h2>
-          </div>
-          <Link className="text-link" to="/about">
-            More about me
-          </Link>
-        </div>
-        <div className="container about-layout">
-          <div className="about-card-large">
-            {siteData.aboutStory.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
-          </div>
-          <div className="stat-wall">
-            {siteData.metrics.map((metric) => (
-              <article className="stat-tile" key={metric.label}>
-                <strong>{metric.value}</strong>
-                <span>{metric.label}</span>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-block">
-        <div className="container section-title-row">
-          <div>
-            <p className="eyebrow">Work History</p>
-            <h2>Sales work organized around research, outreach, qualification, proposals, and client communication.</h2>
-          </div>
-        </div>
-        <div className="container work-ladder">
-          {siteData.workHistory.map((item, index) => (
-            <article className="ladder-item" key={item.role + item.period}>
-              <div className="ladder-number">{String(index + 1).padStart(2, "0")}</div>
-              <div className="ladder-copy">
-                <span>{item.period}</span>
-                <h3>{item.role}</h3>
-                <strong>{item.company}</strong>
-                <ul className="clean-list">
-                  {item.points.map((point) => (
-                    <li key={point}>{point}</li>
-                  ))}
-                </ul>
-              </div>
+      <section className="metric-band" aria-label="Key business development metrics">
+        <div className="container metric-grid">
+          {siteData.metrics.map((metric) => (
+            <article className="metric-card" key={metric.label}>
+              <strong>{metric.value}</strong>
+              <span>{metric.label}</span>
             </article>
           ))}
         </div>
       </section>
 
-      <section className="section-block solid-band">
-        <div className="container section-title-row">
+      <section className="section-block proof-section" aria-label="Business development highlights">
+        <div className="container proof-grid">
           <div>
-            <p className="eyebrow">Featured Work</p>
-            <h2>Software opportunities shaped from early interest into clearer project conversations.</h2>
+            <p className="eyebrow">Highlights</p>
+            <h2>Practical BDE experience across outreach, closing, and vendor coordination.</h2>
           </div>
-          <Link className="text-link" to="/projects">
-            View all work
-          </Link>
-        </div>
-        <div className="container feature-showcase">
-          {featuredCases.map((study) => (
-            <Link className="showcase-card" to="/projects" key={study.slug}>
-              <img src={study.image} alt={study.title} />
-              <span>{study.category}</span>
-              <h3>{study.title}</h3>
-              <p>{study.overview}</p>
-            </Link>
-          ))}
+          <div className="proof-list">
+            {siteData.accomplishments.map((item) => (
+              <p key={item}>{item}</p>
+            ))}
+          </div>
         </div>
       </section>
 
-      <section className="section-block">
-        <div className="container section-title-row">
+      <section className="section-block" id="about">
+        <div className="container about-grid">
           <div>
-            <p className="eyebrow">Skills</p>
-            <h2>Business development strengths across lead generation, outreach, proposal writing, and software sales.</h2>
+            <p className="eyebrow">About</p>
+            <h2>Business development support for IT teams that need stronger sales execution.</h2>
           </div>
-        </div>
-        <div className="container skill-cloud">
-          {skillItems.map((skill) => (
-            <span key={skill}>{skill}</span>
-          ))}
+          <div className="copy-stack">
+            {siteData.aboutStory.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
         </div>
       </section>
 
-      <section className="section-block service-wall-section">
-        <div className="container section-title-row">
-          <div>
-            <p className="eyebrow">What I Can Do</p>
-            <h2>Commercial support for the work that happens before a project is ready for delivery.</h2>
-          </div>
-          <Link className="text-link" to="/services">
-            Services
-          </Link>
+      <section className="section-block muted-section" id="services">
+        <div className="container section-heading">
+          <p className="eyebrow">Services</p>
+          <h2>Services I provide.</h2>
+          <p>
+            Focused BDE support across inbound leads, outbound prospecting, LinkedIn Sales Navigator, Upwork,
+            email outreach, referrals, proposals, and vendor coordination.
+          </p>
         </div>
-        <div className="container service-wall">
-          {coreServices.map((service, index) => (
-            <article className="service-slab" key={service.title}>
-              <span>{String(index + 1).padStart(2, "0")}</span>
+
+        <div className="container card-grid">
+          {featuredServices.map((service, index) => (
+            <article className="service-card" key={service.title}>
+              <span className="card-index">{String(index + 1).padStart(2, "0")}</span>
               <h3>{service.title}</h3>
               <p>{service.summary}</p>
             </article>
@@ -163,23 +94,71 @@ function HomePage() {
       </section>
 
       <section className="section-block">
-        <div className="container channel-marquee">
-          {channelItems.map((channel) => (
-            <article key={channel.title}>
-              <strong>{channel.title}</strong>
-              <span>{channel.summary}</span>
+        <div className="container section-heading">
+          <p className="eyebrow">Technology tracks</p>
+          <h2>Software service areas I can position in client conversations.</h2>
+          <p>
+            I help connect business requirements with practical service categories before proposal and delivery
+            discussions move forward.
+          </p>
+        </div>
+
+        <div className="container track-grid">
+          {technologyTracks.map((service) => (
+            <article className="track-card" key={service.title}>
+              <h3>{service.title}</h3>
+              <div className="chip-row">
+                {service.items.slice(0, 4).map((item) => (
+                  <span className="chip" key={item}>
+                    {item}
+                  </span>
+                ))}
+              </div>
             </article>
           ))}
         </div>
       </section>
 
-      <section className="section-block contact-panel-section">
-        <div className="container contact-cta-panel">
+      <section className="section-block dark-section" id="projects">
+        <div className="container section-heading">
+          <p className="eyebrow">Projects</p>
+          <h2>Project conversations shaped around client need, scope, and conversion.</h2>
+          <p>
+            Examples of the type of software opportunities I can qualify, position, and move from early interest
+            into clearer commercial and delivery discussions.
+          </p>
+        </div>
+
+        <div className="container project-list">
+          {featuredProjects.map((study, index) => (
+            <article className="project-row" key={study.slug}>
+              <span className="project-number">{String(index + 1).padStart(2, "0")}</span>
+              <div>
+                <p className="meta">{study.category}</p>
+                <h3>{study.title}</h3>
+                <p>{study.overview}</p>
+                <div className="project-points">
+                  <p>
+                    <strong>Approach:</strong> {study.approach}
+                  </p>
+                  <p>
+                    <strong>Outcome:</strong> {study.outcome}
+                  </p>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="section-block" id="contact">
+        <div className="container contact-cta">
           <div>
-            <p className="eyebrow">Hire Me</p>
-            <h2>Need stronger lead generation, proposal writing, or client follow-up support?</h2>
+            <p className="eyebrow">Contact</p>
+            <h2>Need BDE support for IT services, startup sales, or client acquisition?</h2>
             <p>
-              I can support full-time, part-time, dedicated, or contract business development work for IT services and software sales.
+              Reach out through LinkedIn, email, or WhatsApp to discuss inbound lead handling, outbound outreach,
+              Upwork support, proposal follow-ups, or vendor coordination.
             </p>
           </div>
           <ActionButtons actions={primaryActions} />

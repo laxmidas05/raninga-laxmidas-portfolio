@@ -2,6 +2,8 @@ import { NavLink, Outlet } from "react-router-dom";
 import { siteData } from "../data/siteData";
 
 function Layout() {
+  const navLinks = siteData.navigation.filter((item) => item.path !== "/");
+
   return (
     <div className="site-shell">
       <header className="site-header">
@@ -12,20 +14,15 @@ function Layout() {
           </NavLink>
           <div className="nav-actions">
             <nav className="nav-links" aria-label="Primary navigation">
-              {siteData.navigation.map((item) => (
-                <NavLink
-                  key={item.path}
-                  to={item.path}
-                  end={item.path === "/"}
-                  className={({ isActive }) => (isActive ? "active" : "")}
-                >
+              {navLinks.map((item) => (
+                <NavLink key={item.path} to={item.path}>
                   {item.label}
                 </NavLink>
               ))}
             </nav>
-            <NavLink className="button nav-cta" to="/contact">
-              Hire me
-            </NavLink>
+            <a className="button nav-cta" href={siteData.profile.whatsapp} target="_blank" rel="noreferrer">
+              Book a Call
+            </a>
           </div>
         </div>
       </header>
